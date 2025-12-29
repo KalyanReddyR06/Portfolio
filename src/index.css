@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark Mode (Default) */
+    --bg-primary: #0F172A;
+    --bg-card: #020617;
+    --accent-primary: #38BDF8;
+    --accent-secondary: #22C55E;
+    --text-primary: #E5E7EB;
+    --text-muted: #94A3B8;
+    --border-color: #1E293B;
+  }
+
+  .light {
+    /* Light Mode */
+    --bg-primary: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --accent-primary: #0284C7;
+    --accent-secondary: #16A34A;
+    --text-primary: #0F172A;
+    --text-muted: #475569;
+    --border-color: #CBD5E1;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-background text-txt-primary transition-colors duration-300;
+  }
+}
